@@ -1,0 +1,26 @@
+{
+  "name": "shopify-tracking-sync",
+  "version": "1.0.0",
+  "description": "Shopify app: auto-sync order tracking to PayPal & Stripe to prevent holds",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "setup-db": "node src/db/migrate.js"
+  },
+  "dependencies": {
+    "@shopify/shopify-api": "^11.0.0",
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "crypto": "^1.0.1",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
